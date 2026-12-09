@@ -23,7 +23,7 @@ authors:
     affiliation: "Shenzhen Institutes of Advanced Technology, Chinese Academy of Sciences, Shenzhen, China"
 version: 1.1.0
 doi: 10.5281/zenodo.24461520
-repository-code: "https://github.com/aI-area/agent-mediated-computation-assurance"
+repository-code: "https://github.com/aI-area/Assurance-of-Tool-Using-AI-Agents-in-Scientific-Computing"
 date-released: 2026-12-09
 license: MIT
 keywords:
