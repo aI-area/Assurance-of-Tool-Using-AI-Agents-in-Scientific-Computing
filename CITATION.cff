@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 message: "If you use this package, please cite the article and the archived release."
-title: "Reproduction package: Assuring Claims Produced by Tool-Using AI Agents"
+title: "Reproduction package: Assurance of Tool-Using AI Agents in Scientific Computing"
 type: software
 authors:
   - family-names: "Hussain"
@@ -34,7 +34,7 @@ keywords:
   - CFD
 preferred-citation:
   type: unpublished
-  title: "Assuring Claims Produced by Tool-Using AI Agents: A Critical Review of Specification, Authorization, Verification, Validation, and Evidence Binding in Computational Engineering"
+  title: "Assurance of Tool-Using AI Agents in Scientific Computing: A Critical Review of Specification, Authorization, Verification, Validation, and Evidence Binding"
   authors:
     - family-names: "Hussain"
       given-names: "Musarat"
