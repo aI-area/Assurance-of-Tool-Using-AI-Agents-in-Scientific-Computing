@@ -1,4 +1,4 @@
-# Reproduction package: Assurance of Tool-Using AI Agents in Scientific Computing
+# Reproduction package for "Assurance of Tool-Using AI Agents in Scientific Computing"
 
 This repository contains the data, code and computational records behind the article
 
