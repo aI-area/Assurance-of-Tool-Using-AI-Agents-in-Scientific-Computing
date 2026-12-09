@@ -1,6 +1,6 @@
 """Recompute the numbers reported for the recall audit and the claim-level audit from the released data.
 
-Run from the Supplementary Material 2 folder: python analysis/reproduce_reported_numbers.py"""
+Run from the review/ folder: python analysis/reproduce_reported_numbers.py"""
 import collections
 import csv
 import itertools

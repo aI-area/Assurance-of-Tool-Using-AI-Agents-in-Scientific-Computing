@@ -1,6 +1,6 @@
 """Figure 10: claim-level audit of the engineering-agent studies.
 
-Usage: python fig10_claim_reaudit.py [summary.json]   (default: claim_audit_summary.json, Supplementary Material 2)"""
+Usage: python fig10_claim_reaudit.py [summary.json]   (default: claim_audit_summary.json in review/claim_audit/)"""
 import json
 import os
 import sys
