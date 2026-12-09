@@ -1,7 +1,7 @@
 """Figure 11: grid convergence and comparison with Ladson's data for the gated NACA 0012 execution.
 
 Usage: python fig11_naca0012_tmr.py [dispositions.json] [CLCD_Ladson_expdata.dat]
-Defaults: the gated-execution dispositions and the Ladson file of the CFD artifacts (Online Resource 3)."""
+Defaults: the gated-execution dispositions and the Ladson file of the CFD artifacts (Supplementary Material 3)."""
 import json
 import os
 import sys

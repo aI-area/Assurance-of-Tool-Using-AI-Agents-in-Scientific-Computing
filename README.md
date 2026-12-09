@@ -1,8 +1,8 @@
-# Reproduction package: Assurance of Agent-Mediated Computational-Engineering Claims
+# Reproduction package: Assuring Claims Produced by Tool-Using AI Agents
 
 This repository contains the data, code and computational records behind the article
 
-> M. Hussain, J. Hussain, Y. A. Bangash, J. Abbas, Z. Ma, H. Wu, *Assurance of Agent-Mediated Computational-Engineering Claims: A Critical Review of Specification, Authorization, Verification, Validation, and Evidence Binding*, manuscript submitted for publication.
+> M. Hussain, J. Hussain, Y. A. Bangash, J. Abbas, Z. Ma, H. Wu, *Assuring Claims Produced by Tool-Using AI Agents: A Critical Review of Specification, Authorization, Verification, Validation, and Evidence Binding in Computational Engineering*, manuscript submitted for publication.
 
 It reproduces every number reported for the literature review, the recall audit and the claim-level audit; it verifies the preregistration and the authorization record of the NACA 0012 case; it replays the frozen analysis of that case from its native force histories; and it regenerates all figures.
 
@@ -49,16 +49,16 @@ cfd/
                    of the frozen procedure, without the gate (3 Nov 2026)
   exhibit/         native logs and force histories of the under-resolved realization of Section 7.4
 figures/           figure programs (shared style in figstyle.py) and their input data
-supplement/        Online Resource 1 of the article (supplementary text, tables and figures, PDF)
+supplement/        Supplementary Material 1 of the article (supplementary text, tables and figures, PDF)
 ```
 
-## Online Resources of the article
+## Supplementary material of the article
 
 The electronic supplementary material submitted with the article corresponds to this repository as follows.
 
-| Online Resource | Content | Location in this repository |
+| Supplementary Material | Content | Location in this repository |
 |---|---|---|
-| 1 | Supplementary text, tables and figures | `supplement/Online_Resource_1_supplement.pdf` |
+| 1 | Supplementary text, tables and figures | `supplement/Supplementary_Material_1.pdf` |
 | 2 | Data of the literature review, the recall audit and the claim-level audit | `review/` |
 | 3 | Code and records of the NACA 0012 case, and the figure programs | `cfd/`, `figures/` |
 

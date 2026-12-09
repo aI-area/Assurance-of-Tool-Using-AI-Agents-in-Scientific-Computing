@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 message: "If you use this package, please cite the article and the archived release."
-title: "Reproduction package: Assurance of Agent-Mediated Computational-Engineering Claims"
+title: "Reproduction package: Assuring Claims Produced by Tool-Using AI Agents"
 type: software
 authors:
   - family-names: "Hussain"
@@ -34,7 +34,7 @@ keywords:
   - CFD
 preferred-citation:
   type: unpublished
-  title: "Assurance of Agent-Mediated Computational-Engineering Claims: A Critical Review of Specification, Authorization, Verification, Validation, and Evidence Binding"
+  title: "Assuring Claims Produced by Tool-Using AI Agents: A Critical Review of Specification, Authorization, Verification, Validation, and Evidence Binding in Computational Engineering"
   authors:
     - family-names: "Hussain"
       given-names: "Musarat"

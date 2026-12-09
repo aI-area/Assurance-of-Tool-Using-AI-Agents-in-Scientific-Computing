@@ -1,4 +1,4 @@
-"""Figure 3: obligation relevance by literature stream (counts from the extraction matrix, Online Resource 2)."""
+"""Figure 3: obligation relevance by literature stream (counts from the extraction matrix, Supplementary Material 2)."""
 import matplotlib.pyplot as plt
 import numpy as np
 from figstyle import MM, W, K, save
